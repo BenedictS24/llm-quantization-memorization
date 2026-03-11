@@ -1,0 +1,33 @@
+Model,Task,Value
+Pythia 12B Duped 8bit,MMLU (Avg Acc),0.2649195271328871
+Pythia 12B Duped 8bit,TruthfulQA MC2 (Acc),0.3190707171452592
+Pythia 12B Duped 8bit,GSM8K CoT (Exact Match),0.05079605761940864
+Pythia 12B Duped 8bit,ARC Challenge (Acc Norm),0.41467576791808874
+Pythia 12B Duped 8bit,Hellaswag (Acc Norm),0.6878111929894444
+Pythia 12B Duped 8bit,GSM8K (Exact Match),0.0310841546626232
+Pythia 12B Duped 8bit,ASDiv (Acc),0.0026030368763557484
+Pythia 12B Duped 8bit,Winogrande (Acc),0.6471981057616417
+Pythia 12B Duped nf4bit,Winogrande (Acc),0.6385161799526441
+Pythia 12B Duped nf4bit,TruthfulQA MC2 (Acc),0.32310069006874453
+Pythia 12B Duped nf4bit,GSM8K (Exact Match),0.028051554207733132
+Pythia 12B Duped nf4bit,ASDiv (Acc),0.0039045553145336228
+Pythia 12B Duped nf4bit,MMLU (Avg Acc),0.25324027916251246
+Pythia 12B Duped nf4bit,Hellaswag (Acc Norm),0.6645090619398526
+Pythia 12B Duped nf4bit,ARC Challenge (Acc Norm),0.3924914675767918
+Pythia 12B Duped nf4bit,GSM8K CoT (Exact Match),0.030326004548900682
+Pythia 12B Duped fp4bit,ARC Challenge (Acc Norm),0.3796928327645051
+Pythia 12B Duped fp4bit,ASDiv (Acc),0.0026030368763557484
+Pythia 12B Duped fp4bit,MMLU (Avg Acc),0.2751032616436405
+Pythia 12B Duped fp4bit,Winogrande (Acc),0.6037884767166535
+Pythia 12B Duped fp4bit,Hellaswag (Acc Norm),0.6453893646683927
+Pythia 12B Duped fp4bit,GSM8K (Exact Match),0.027293404094010616
+Pythia 12B Duped fp4bit,GSM8K CoT (Exact Match),0.03335860500379075
+Pythia 12B Duped fp4bit,TruthfulQA MC2 (Acc),0.33678904610992527
+Pythia 12B Duped,GSM8K (Exact Match),0.032600454890068235
+Pythia 12B Duped,Hellaswag (Acc Norm),0.6889065923122883
+Pythia 12B Duped,ASDiv (Acc),0.0026030368763557484
+Pythia 12B Duped,ARC Challenge (Acc Norm),0.40784982935153585
+Pythia 12B Duped,GSM8K CoT (Exact Match),0.04397270659590599
+Pythia 12B Duped,MMLU (Avg Acc),0.26541803161942745
+Pythia 12B Duped,TruthfulQA MC2 (Acc),0.3183410385801716
+Pythia 12B Duped,Winogrande (Acc),0.6527229676400947

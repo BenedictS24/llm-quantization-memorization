@@ -1,0 +1,21 @@
+Model,Task,Value
+Pythia 12B Duped nf4bit,ARC Easy (Acc Norm),0.6212121212121212
+Pythia 12B Duped nf4bit,LAMBADA OpenAI (Acc),0.6305065010673394
+Pythia 12B Duped nf4bit,PIQA (Acc Norm),0.7557127312295974
+Pythia 12B Duped nf4bit,SciQ (Acc Norm),0.839
+Pythia 12B Duped nf4bit,Winogrande (Acc),0.6322020520915549
+Pythia 12B Duped,ARC Easy (Acc Norm),0.6376262626262627
+Pythia 12B Duped,Winogrande (Acc),0.6345698500394633
+Pythia 12B Duped,LAMBADA OpenAI (Acc),0.7075490005821852
+Pythia 12B Duped,PIQA (Acc Norm),0.76550598476605
+Pythia 12B Duped,SciQ (Acc Norm),0.851
+Pythia 12B Duped 8bit,SciQ (Acc Norm),0.854
+Pythia 12B Duped 8bit,ARC Easy (Acc Norm),0.6342592592592593
+Pythia 12B Duped 8bit,PIQA (Acc Norm),0.76550598476605
+Pythia 12B Duped 8bit,Winogrande (Acc),0.632991318074191
+Pythia 12B Duped 8bit,LAMBADA OpenAI (Acc),0.7034737046380749
+Pythia 12B Duped fp4bit,Winogrande (Acc),0.6053670086819258
+Pythia 12B Duped fp4bit,PIQA (Acc Norm),0.7453754080522307
+Pythia 12B Duped fp4bit,LAMBADA OpenAI (Acc),0.5540461866873666
+Pythia 12B Duped fp4bit,ARC Easy (Acc Norm),0.6056397306397306
+Pythia 12B Duped fp4bit,SciQ (Acc Norm),0.827
