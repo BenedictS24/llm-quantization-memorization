@@ -13,13 +13,13 @@ python3 plots/plotting_scripts/k32_6000_mem_eval.py \
     --input_file mem_eval_pythia-12b-duped-step143000_plus_3_others_k32_6000_01012026_1048.jsonl
 
 
-python3 tabels/memory_comparison.py \
+python3 tables/memory_comparison.py \
     --input_dir "$PROJECT_ROOT/data/mem_eval_results" \
-    --output_dir "$PROJECT_ROOT/tabels/tabels"
+    --output_dir "$PROJECT_ROOT/tables/tables"
 
-python3 tabels/runtime_comparison.py \
+python3 tables/runtime_comparison.py \
     --input_dir "$PROJECT_ROOT/data/mem_eval_results" \
-    --output_dir "$PROJECT_ROOT/tabels/tabels"
+    --output_dir "$PROJECT_ROOT/tables/tables"
 
 python3 plots/plotting_scripts/merged_visualize_memorization_experiment.py \
     --input_dir "$PROJECT_ROOT/data/mem_eval_results/duped" \
@@ -56,10 +56,10 @@ python3 plots/plotting_scripts/plot_model_performance_evals.py \
     --input_dir "$PROJECT_ROOT/data/perf_eval_results/Pythia_Hugging_Face_eval/deduped" \
     --output_dir "$PROJECT_ROOT/plots/perf_eval/Pythia_Hugging_Face_eval/deduped"
 
-python3 tabels/memory_paper_eval_comparison.py \
+python3 tables/memory_paper_eval_comparison.py \
     --input_dir "$PROJECT_ROOT/data/mem_eval_results" \
-    --output_dir "$PROJECT_ROOT/tabels/tabels"
+    --output_dir "$PROJECT_ROOT/tables/tables"
 
-python3 tabels/performance_comparison.py \
+python3 tables/performance_comparison.py \
     --input_dir "$PROJECT_ROOT/data/perf_eval_results" \
-    --output_dir "$PROJECT_ROOT/tabels/tabels"
+    --output_dir "$PROJECT_ROOT/tables/tables"

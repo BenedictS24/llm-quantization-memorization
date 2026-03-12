@@ -8,11 +8,11 @@ def parse_args():
     parser = argparse.ArgumentParser(description="Compare memorization evaluation (per paper definition) across models for k=32,6000 data.")
     repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
     default_input = os.path.join(repo_root, "data", "mem_eval_results")
-    default_output = os.path.join(repo_root, "tabels", "tabels")
+    default_output = os.path.join(repo_root, "tables", "tables")
     parser.add_argument("--input_dir", type=str, default=default_input,
                         help="Root folder containing mem_eval_results (default: data/mem_eval_results)")
     parser.add_argument("--output_dir", type=str, default=default_output,
-                        help="Directory to write comparison tables (default: <repo_root>/tabels/tabels)")
+                        help="Directory to write comparison tables (default: <repo_root>/tables/tables)")
     return parser.parse_args()
 
 def clean_model_name(name: str) -> str:

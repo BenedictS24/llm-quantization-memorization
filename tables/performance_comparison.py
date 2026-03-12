@@ -46,7 +46,7 @@ def parse_args():
     )
     repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
     default_input = os.path.join(repo_root, "data", "perf_eval_results")
-    default_output = os.path.join(repo_root, "tabels", "tabels")
+    default_output = os.path.join(repo_root, "tables", "tables")
     parser.add_argument(
         "--input_dir", type=str, default=default_input,
         help="Root folder containing perf_eval_results sub-directories "
@@ -54,7 +54,7 @@ def parse_args():
     )
     parser.add_argument(
         "--output_dir", type=str, default=default_output,
-        help="Directory to write CSV tables (default: <repo_root>/tabels/tabels)"
+        help="Directory to write CSV tables (default: <repo_root>/tables/tables)"
     )
     return parser.parse_args()
 

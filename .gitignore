@@ -3,7 +3,7 @@ models/
 plots/mem_eval/
 plots/perf_eval/
 plots/svg/
-tabels/tabels/
+tables/tables/
 test_memorization/pythia-12b_memorized-evals/
 test_performance/lm-evaluation-harness/
 logs/
